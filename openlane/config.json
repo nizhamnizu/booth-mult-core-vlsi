@@ -1,0 +1,17 @@
+{
+    "DESIGN_NAME": "booth_mult_core",
+    "VERILOG_FILES": "dir::../rtl/booth_mult_core.v",
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 10.0,
+    "PNR_SDC_FILE": "dir::constraints.sdc",
+    "SIGNOFF_SDC_FILE": "dir::constraints.sdc",
+    "FP_SIZING": "absolute",
+    "DIE_AREA": [0, 0, 120, 120],
+    "FP_CORE_UTIL": 40,
+    "PL_TARGET_DENSITY_PCT": 55,
+    "RT_MAX_LAYER": "met4",
+    "DESIGN_REPAIR_MAX_WIRE_LENGTH": 0,
+    "RUN_LVS": true,
+    "RUN_MAGIC_DRC": true,
+    "RUN_KLAYOUT_DRC": true
+}
